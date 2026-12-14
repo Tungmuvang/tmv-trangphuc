@@ -71,11 +71,12 @@ def build_group(src_root, group, limit):
     if os.path.isdir(xem_dir):
         for v in walk_files(xem_dir):
             xem[stem_rel(v, xem_dir)] = v
-    pairs = []
+    pairs, used_xem = [], set()
     for d in data:
         pairs.append((d, os.path.relpath(d, src_root)))
         v = xem.get(stem_rel(d, data_dir))
-        if v:
+        if v and v not in used_xem:  # 2 file DATA khác đuôi có thể dùng chung 1 ảnh XEM
+            used_xem.add(v)
             pairs.append((v, os.path.relpath(v, src_root)))
     os.makedirs(OUT, exist_ok=True)
     zpath = os.path.join(OUT, group + ".zip")
