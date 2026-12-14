@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "updated": "2026-12-14 14:41",
+ "packs": [
+  {
+   "id": "AODAI",
+   "name": "Áo dài",
+   "file": "AODAI.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AODAI.zip",
+   "size": 4166135,
+   "count": 6,
+   "version": "adf4806613"
+  },
+  {
+   "id": "AONAM",
+   "name": "Áo nam",
+   "file": "AONAM.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AONAM.zip",
+   "size": 8489532,
+   "count": 6,
+   "version": "228e0372f3"
+  },
+  {
+   "id": "AONU",
+   "name": "Áo nữ",
+   "file": "AONU.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AONU.zip",
+   "size": 4391872,
+   "count": 6,
+   "version": "3352a2e912"
+  },
+  {
+   "id": "HOCSINH",
+   "name": "Học sinh",
+   "file": "HOCSINH.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/HOCSINH.zip",
+   "size": 23335664,
+   "count": 6,
+   "version": "34578c84fe"
+  },
+  {
+   "id": "QUANPHUC",
+   "name": "Quân phục",
+   "file": "QUANPHUC.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/QUANPHUC.zip",
+   "size": 4282558,
+   "count": 6,
+   "version": "0f44d910af"
+  }
+ ]
+}
