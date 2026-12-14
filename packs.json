@@ -1,51 +1,123 @@
 {
  "version": 1,
- "updated": "2026-12-14 14:41",
+ "updated": "2026-12-14 14:49",
  "packs": [
   {
    "id": "AODAI",
    "name": "Áo dài",
    "file": "AODAI.zip",
    "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AODAI.zip",
-   "size": 4166135,
-   "count": 6,
-   "version": "adf4806613"
+   "size": 43884066,
+   "count": 81,
+   "version": "d1849cc77a"
   },
   {
    "id": "AONAM",
    "name": "Áo nam",
    "file": "AONAM.zip",
    "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AONAM.zip",
-   "size": 8489532,
-   "count": 6,
-   "version": "228e0372f3"
+   "size": 194743711,
+   "count": 202,
+   "version": "5924af6195"
   },
   {
    "id": "AONU",
    "name": "Áo nữ",
    "file": "AONU.zip",
    "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/AONU.zip",
-   "size": 4391872,
-   "count": 6,
-   "version": "3352a2e912"
+   "size": 263582861,
+   "count": 255,
+   "version": "e47cd6f4cd"
+  },
+  {
+   "id": "CANHAN1",
+   "name": "Cá nhân 1",
+   "file": "CANHAN1.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CANHAN1.zip",
+   "size": 18445710,
+   "count": 56,
+   "version": "f9cb0aa232"
+  },
+  {
+   "id": "CANHAN2",
+   "name": "Cá nhân 2",
+   "file": "CANHAN2.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CANHAN2.zip",
+   "size": 18445710,
+   "count": 56,
+   "version": "2714b1ab29"
+  },
+  {
+   "id": "CAUVAI",
+   "name": "Cầu vai",
+   "file": "CAUVAI.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CAUVAI.zip",
+   "size": 7028044,
+   "count": 66,
+   "version": "3f1f645f1b"
+  },
+  {
+   "id": "CUBA",
+   "name": "Cụ bà",
+   "file": "CUBA.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CUBA.zip",
+   "size": 21570041,
+   "count": 61,
+   "version": "946242499b"
   },
   {
    "id": "HOCSINH",
    "name": "Học sinh",
    "file": "HOCSINH.zip",
    "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/HOCSINH.zip",
-   "size": 23335664,
-   "count": 6,
-   "version": "34578c84fe"
+   "size": 421907114,
+   "count": 122,
+   "version": "d1062f0274"
+  },
+  {
+   "id": "MORONG1",
+   "name": "Mở rộng 1",
+   "file": "MORONG1.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/MORONG1.zip",
+   "size": 374180525,
+   "count": 234,
+   "version": "7ecb8e957f"
   },
   {
    "id": "QUANPHUC",
    "name": "Quân phục",
    "file": "QUANPHUC.zip",
    "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/QUANPHUC.zip",
-   "size": 4282558,
-   "count": 6,
-   "version": "0f44d910af"
+   "size": 34547837,
+   "count": 45,
+   "version": "b4591620ec"
+  },
+  {
+   "id": "THAYCHUA",
+   "name": "Thầy chùa",
+   "file": "THAYCHUA.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/THAYCHUA.zip",
+   "size": 14574364,
+   "count": 20,
+   "version": "34de2ed010"
+  },
+  {
+   "id": "TOC",
+   "name": "Tóc",
+   "file": "TOC.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/TOC.zip",
+   "size": 45386670,
+   "count": 48,
+   "version": "86000b4e88"
+  },
+  {
+   "id": "TRANGSUC",
+   "name": "Trang sức",
+   "file": "TRANGSUC.zip",
+   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/TRANGSUC.zip",
+   "size": 2874640,
+   "count": 26,
+   "version": "ef4dba5a43"
   }
  ]
 }
