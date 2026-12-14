@@ -1,0 +1,176 @@
+{
+ "version": 1,
+ "updated": "2026-12-14 11:52",
+ "groups": [
+  {
+   "id": "hoc-sinh",
+   "name": "Học sinh",
+   "items": [
+    {
+     "name": "ÁO HỌC SINH (1)",
+     "file": "data/hoc-sinh/ao-hoc-sinh-1.png",
+     "thumb": "thumbs/hoc-sinh/ao-hoc-sinh-1.jpg",
+     "size": 1876419,
+     "hash": "a31545df3a"
+    },
+    {
+     "name": "ÁO HỌC SINH (2)",
+     "file": "data/hoc-sinh/ao-hoc-sinh-2.png",
+     "thumb": "thumbs/hoc-sinh/ao-hoc-sinh-2.jpg",
+     "size": 2094727,
+     "hash": "76f90f32f4"
+    },
+    {
+     "name": "ÁO HỌC SINH (3)",
+     "file": "data/hoc-sinh/ao-hoc-sinh-3.png",
+     "thumb": "thumbs/hoc-sinh/ao-hoc-sinh-3.jpg",
+     "size": 447112,
+     "hash": "f2ab88372b"
+    },
+    {
+     "name": "ÁO HỌC SINH (4)",
+     "file": "data/hoc-sinh/ao-hoc-sinh-4.png",
+     "thumb": "thumbs/hoc-sinh/ao-hoc-sinh-4.jpg",
+     "size": 672716,
+     "hash": "896d85d1d9"
+    }
+   ]
+  },
+  {
+   "id": "quan-phuc",
+   "name": "Quân phục",
+   "items": [
+    {
+     "name": "K (1)",
+     "file": "data/quan-phuc/k-1.png",
+     "thumb": "thumbs/quan-phuc/k-1.jpg",
+     "size": 251713,
+     "hash": "1da1b84d11"
+    },
+    {
+     "name": "K (2)",
+     "file": "data/quan-phuc/k-2.png",
+     "thumb": "thumbs/quan-phuc/k-2.jpg",
+     "size": 881134,
+     "hash": "5f5a15ff50"
+    },
+    {
+     "name": "K (3)",
+     "file": "data/quan-phuc/k-3.png",
+     "thumb": "thumbs/quan-phuc/k-3.jpg",
+     "size": 666539,
+     "hash": "bb98bd9b4a"
+    },
+    {
+     "name": "K (4)",
+     "file": "data/quan-phuc/k-4.png",
+     "thumb": "thumbs/quan-phuc/k-4.jpg",
+     "size": 649686,
+     "hash": "1ccc73eb4b"
+    }
+   ]
+  },
+  {
+   "id": "ao-dai",
+   "name": "Áo dài",
+   "items": [
+    {
+     "name": "áo dài (1)",
+     "file": "data/ao-dai/ao-dai-1.png",
+     "thumb": "thumbs/ao-dai/ao-dai-1.jpg",
+     "size": 659723,
+     "hash": "e6ca9bc627"
+    },
+    {
+     "name": "áo dài (2)",
+     "file": "data/ao-dai/ao-dai-2.png",
+     "thumb": "thumbs/ao-dai/ao-dai-2.jpg",
+     "size": 613242,
+     "hash": "069425b23c"
+    },
+    {
+     "name": "áo dài (3)",
+     "file": "data/ao-dai/ao-dai-3.png",
+     "thumb": "thumbs/ao-dai/ao-dai-3.jpg",
+     "size": 666132,
+     "hash": "79db6f5ecf"
+    },
+    {
+     "name": "áo dài (4)",
+     "file": "data/ao-dai/ao-dai-4.png",
+     "thumb": "thumbs/ao-dai/ao-dai-4.jpg",
+     "size": 424664,
+     "hash": "b8570ad1f1"
+    }
+   ]
+  },
+  {
+   "id": "ao-nam",
+   "name": "Áo nam",
+   "items": [
+    {
+     "name": "Áo Nam tmvvip2 (1)",
+     "file": "data/ao-nam/ao-nam-tmvvip2-1.png",
+     "thumb": "thumbs/ao-nam/ao-nam-tmvvip2-1.jpg",
+     "size": 1348371,
+     "hash": "bb678c07c1"
+    },
+    {
+     "name": "Áo Nam tmvvip2 (2)",
+     "file": "data/ao-nam/ao-nam-tmvvip2-2.png",
+     "thumb": "thumbs/ao-nam/ao-nam-tmvvip2-2.jpg",
+     "size": 798487,
+     "hash": "e01bfdb909"
+    },
+    {
+     "name": "Áo Nam tmvvip2 (3)",
+     "file": "data/ao-nam/ao-nam-tmvvip2-3.png",
+     "thumb": "thumbs/ao-nam/ao-nam-tmvvip2-3.jpg",
+     "size": 2066701,
+     "hash": "44b5307226"
+    },
+    {
+     "name": "Áo Nam tmvvip2 (4)",
+     "file": "data/ao-nam/ao-nam-tmvvip2-4.png",
+     "thumb": "thumbs/ao-nam/ao-nam-tmvvip2-4.jpg",
+     "size": 2155167,
+     "hash": "bc2f0e0f87"
+    }
+   ]
+  },
+  {
+   "id": "ao-nu",
+   "name": "Áo nữ",
+   "items": [
+    {
+     "name": "TMVVIP2 (1)",
+     "file": "data/ao-nu/tmvvip2-1.png",
+     "thumb": "thumbs/ao-nu/tmvvip2-1.jpg",
+     "size": 352257,
+     "hash": "b5f98ae5a9"
+    },
+    {
+     "name": "TMVVIP2 (2)",
+     "file": "data/ao-nu/tmvvip2-2.png",
+     "thumb": "thumbs/ao-nu/tmvvip2-2.jpg",
+     "size": 1245224,
+     "hash": "524a4b3795"
+    },
+    {
+     "name": "TMVVIP2 (3)",
+     "file": "data/ao-nu/tmvvip2-3.png",
+     "thumb": "thumbs/ao-nu/tmvvip2-3.jpg",
+     "size": 8354762,
+     "hash": "da83b4e6b1"
+    },
+    {
+     "name": "TMVVIP2 (4)",
+     "file": "data/ao-nu/tmvvip2-4.png",
+     "thumb": "thumbs/ao-nu/tmvvip2-4.jpg",
+     "size": 570345,
+     "hash": "9e67f8c006"
+    }
+   ]
+  }
+ ]
+}
