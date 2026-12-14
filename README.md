@@ -1,23 +1,21 @@
 # Kho trang phục TMV
 
-Kho áo online cho panel **TMV Ảnh Thẻ** (Photoshop). Panel đọc `catalog.json` tại:
+Gói tài nguyên trang phục cho panel **TMV Ảnh Thẻ** (Photoshop).
+
+- `packs.json`: danh sách gói. Panel đọc file này qua `raw.githubusercontent.com`.
+- Mỗi nhóm (AONAM, AONU, AODAI…) là một file zip trong mục **Releases**, tag `goi`.
+- Trong panel, bấm **Tải tài nguyên**: panel tải các zip về rồi giải nén ra `<thư mục chọn>\<NHÓM>\XEM` và `\DATA`. Phiên bản đã tải được ghi trong `.tmv_goi.json`.
+
+## Thêm hoặc cập nhật gói
+
+Nguồn phải có cấu trúc kiểu TMV VIP: `<NHÓM>\DATA\<tab con>\*.png|psd` và `<NHÓM>\XEM\<tab con>\*.png`, ảnh nhỏ cùng tên với file trong DATA.
 
 ```
-https://raw.githubusercontent.com/Tungmuvang/tmv-trangphuc/main/catalog.json
+python tao_goi.py "E:\New folder\TMVDATA\ANHTHE" --nhom AONAM,AODAI --dang
 ```
 
-## Thêm / sửa mẫu
+- Bỏ `--nhom` để đóng gói tất cả các nhóm.
+- `--toi-da 6`: mỗi nhóm chỉ lấy 6 mẫu, dùng để thử.
+- `--dang`: đưa zip lên Releases và push `packs.json`.
 
-1. Bỏ file áo (PNG nền trong suốt, PSD, JPG) vào `NguonAo\<Tên nhóm>\`, ví dụ:
-   - `NguonAo\Áo nam\Vest đen 1.png`
-   - `NguonAo\Áo dài\DATA\...` + `NguonAo\Áo dài\XEM\...` (kiểu TMV VIP cũng được)
-2. Chạy `python tao_danh_muc.py` để tạo `data\`, `thumbs\` và `catalog.json`.
-3. Đẩy lên GitHub:
-   ```
-   git add -A
-   git commit -m "Cập nhật mẫu"
-   git push
-   ```
-
-Thư mục `NguonAo` không bị đẩy lên. Mỗi file phải dưới 95 MB. Sau khi push, khoảng 5 phút sau bấm **Cập nhật danh mục** trong panel sẽ thấy mẫu mới.
-Mẫu nào sửa file thì panel tự tải lại bản mới (nhận ra nhờ mã `hash`).
+Mỗi zip phải dưới 2 GB. Gói nào đổi nội dung thì panel báo **Có bản mới**.
