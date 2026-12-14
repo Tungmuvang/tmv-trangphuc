@@ -39,6 +39,10 @@ NAMES = {
 }
 
 
+# Nhóm không phát hành (đã gỡ khỏi kho theo yêu cầu, 14/12/2026)
+BO_QUA = {"CANHAN1", "CANHAN2"}
+
+
 def natkey(s):
     return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", s)]
 
@@ -114,6 +118,7 @@ def main():
     ap.add_argument("--dang", action="store_true")
     a = ap.parse_args()
     groups = [g for g in sorted(os.listdir(a.nguon)) if os.path.isdir(os.path.join(a.nguon, g))]
+    groups = [g for g in groups if g.upper() not in BO_QUA]
     if a.nhom:
         want = [x.strip().upper() for x in a.nhom.split(",")]
         groups = [g for g in groups if g.upper() in want]

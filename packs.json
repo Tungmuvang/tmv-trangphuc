@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14 14:49",
+ "updated": "2026-12-14 18:15",
  "packs": [
   {
    "id": "AODAI",
@@ -28,24 +28,6 @@
    "size": 263582861,
    "count": 255,
    "version": "e47cd6f4cd"
-  },
-  {
-   "id": "CANHAN1",
-   "name": "Cá nhân 1",
-   "file": "CANHAN1.zip",
-   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CANHAN1.zip",
-   "size": 18445710,
-   "count": 56,
-   "version": "f9cb0aa232"
-  },
-  {
-   "id": "CANHAN2",
-   "name": "Cá nhân 2",
-   "file": "CANHAN2.zip",
-   "url": "https://github.com/Tungmuvang/tmv-trangphuc/releases/download/goi/CANHAN2.zip",
-   "size": 18445710,
-   "count": 56,
-   "version": "2714b1ab29"
   },
   {
    "id": "CAUVAI",
